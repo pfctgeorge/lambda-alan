@@ -1,0 +1,16 @@
+
+
+java:S1192'"GDefine a constant instead of duplicating this literal "UserId" 3 times.(ôÔ’ûÿÿÿÿ8âÔÁáö2J$58678978-f226-4d5c-aef6-27a415c578d0
+}
+java:S11417"5Extract this nested try block into a separate method.(¡»¢üùÿÿÿÿ8ãÔÁáö2J$49133bac-1851-4054-bcb2-816db5bf6811
+€
+java:S6242"8Set the credentials provider explicitly on this builder.(±¸Š½ùÿÿÿÿ8ìÔÁáö2J$4f041ef0-1115-4758-b298-8d565162bbd3
+r
+java:S6241"*Set the region explicitly on this builder.(±¸Š½ùÿÿÿÿ8ìÔÁáö2J$66c8ca61-5d7a-4057-888b-90ec82be49f1
+€
+java:S6242"8Set the credentials provider explicitly on this builder.(ÿ×—”ıÿÿÿÿ8íÔÁáö2J$aa11a1d9-78e5-45c4-8ff2-0c778e587d74
+r
+java:S6241"*Set the region explicitly on this builder.(ÿ×—”ıÿÿÿÿ8íÔÁáö2J$1694892c-8474-40be-86fc-ec4dd0bebc6a
+x
+java:S1611 "5Remove the parentheses around the "message" parameter(Ú÷İ…8ˆÕÁáö2J$513d8f04-9d73-4c24-926f-870b4f20d57a
+G	java:S106E"+Replace this use of System.out by a logger.(ñâ’´8”ÅÃáö2
